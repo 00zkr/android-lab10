@@ -4,11 +4,10 @@ Drawer Fragments is a compact Android app that demonstrates a Navigation Drawer 
 
 ## Screenshots
 
-![Fragment one](docs/screenshots/fragment-one.png)
+<img width="300" alt="fragment-one" src="https://github.com/user-attachments/assets/41bc68de-1cba-4be9-8e24-08a4b9959d6d" />
+<img width="300" alt="drawer-menu" src="https://github.com/user-attachments/assets/53f637c8-9da9-41d5-a2b8-0788d61005de" />
+<img width="300" alt="fragment-list" src="https://github.com/user-attachments/assets/e9cbd1c3-aa93-4cf7-9e58-3bef609dfbba" />
 
-![Navigation drawer](docs/screenshots/drawer-menu.png)
-
-![List fragment](docs/screenshots/fragment-list.png)
 
 ## Overview
 
